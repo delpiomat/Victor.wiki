@@ -16,7 +16,7 @@ In bioinformatics, neighbor joining is a bottom-up (agglomerative) clustering me
 
 `.\phylogen --function 1 --in input.FASTA`
 
-
+***
 ## ClustalW
  Multiple Sequence Alignment by CLUSTALW
 
@@ -24,7 +24,7 @@ In bioinformatics, neighbor joining is a bottom-up (agglomerative) clustering me
 
 This implementation of ClustalW use Global Alignement if need to align 2 sequence. For more than 2 sequence use _Segment-based multiple sequence alignment [Rausch et al, 2008]_, instead of individual characters align token of sequence (sub string of initial sequence). The token size may be setted by parameter `-t`. 
 
-
+***
 ## Default setting
 
 If `--in` not specified use /data/cyc1_input.fasta and print to screen phylogenetic tree in NEWICK format.
