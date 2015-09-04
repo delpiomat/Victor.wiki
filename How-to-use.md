@@ -27,8 +27,16 @@ This implementation of ClustalW use Global Alignement if need to align 2 sequenc
 ***
 ## Default setting
 
-If `--in` not specified use /data/cyc1_input.fasta and print to screen phylogenetic tree in NEWICK format.
-The default token size (if `-t` not specified) was 10% size of first sequence in file FASTA.
-For more detail use help command `.\phylogen -h`.
+* If `--in` not specified use /data/cyc1_input.fasta and print to screen phylogenetic tree in NEWICK format.
+
+* The default token size (if `-t` not specified) was 10% size of first sequence in file FASTA.
+
+* Example below show how to set different substitution matrix and use different fasta file:<br>
+`./phylogen --function 2 -m pam30.dat --in ../../../Scrivania/hemo.fasta -t 12` <br>
+use `TAB` on keyboard for choose correct path.
+
+* For more detail use help command `.\phylogen -h`.
+
+
 
  
